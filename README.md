@@ -1,6 +1,5 @@
 # Non-Routine_K-8_Math_Problems
 
-## License & Attribution
 All Inside Problem Solving documents © 2021 The Charles A. Dana Center at The University of Texas at Austin. This work is licensed under a [Creative Commons Attribution-NonCommercial-NoDerivatives 3.0 Unported License (CC BY-NC-ND 3.0)](https://creativecommons.org/licenses/by-nc-nd/3.0/deed.en_US). No changes have been made to these documents.
 
 - [CourtneysCollection_SolutionsGuide_LevelsA-E](https://scottesperanto-cmyk.github.io/Non-Routine_K-8_Math_Problems/CourtneysCollection_SolutionsGuide_LevelsA-E.pdf)
